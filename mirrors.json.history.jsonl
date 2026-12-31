@@ -1,39 +1,3 @@
-{"duration":1.8214,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://repo.archlinuxcn.org/"}
-{"duration":null,"error":"URLError: <urlopen error [Errno 101] Network is unreachable>","last_sync":null,"ok":false,"t":1798545110.473,"url":"https://mirrors.cernet.edu.cn/archlinuxcn/"}
-{"duration":2.5693,"error":null,"last_sync":1798535596,"ok":true,"t":1798545110.473,"url":"https://mirrors.bfsu.edu.cn/archlinuxcn/"}
-{"duration":3.8756,"error":null,"last_sync":1798379776,"ok":true,"t":1798545110.473,"url":"https://mirrors.pku.edu.cn/archlinuxcn/"}
-{"duration":3.2714,"error":null,"last_sync":1798524047,"ok":true,"t":1798545110.473,"url":"https://mirrors.cloud.tencent.com/archlinuxcn/"}
-{"duration":1.7048,"error":"HTTP 403 Forbidden","last_sync":null,"ok":false,"t":1798545110.473,"url":"https://mirrors.163.com/archlinux-cn/"}
-{"duration":4.4221,"error":null,"last_sync":1798475720,"ok":true,"t":1798545110.473,"url":"https://mirrors.aliyun.com/archlinuxcn/"}
-{"duration":1.4691,"error":null,"last_sync":1798494056,"ok":true,"t":1798545110.473,"url":"https://repo.huaweicloud.com/archlinuxcn/"}
-{"duration":3.4785,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirrors.tuna.tsinghua.edu.cn/archlinuxcn/"}
-{"duration":2.8749,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirrors.ustc.edu.cn/archlinuxcn/"}
-{"duration":3.2773,"error":null,"last_sync":1798524047,"ok":true,"t":1798545110.473,"url":"https://mirrors.qlu.edu.cn/archlinuxcn/"}
-{"duration":2.5633,"error":null,"last_sync":1798524047,"ok":true,"t":1798545110.473,"url":"https://mirrors.hit.edu.cn/archlinuxcn/"}
-{"duration":2.9023,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirrors.jlu.edu.cn/archlinuxcn/"}
-{"duration":4.2834,"error":null,"last_sync":1798535596,"ok":true,"t":1798545110.473,"url":"https://mirrors.zju.edu.cn/archlinuxcn/"}
-{"duration":4.0083,"error":null,"last_sync":1798534206,"ok":true,"t":1798545110.473,"url":"https://mirror.sjtu.edu.cn/archlinux-cn/"}
-{"duration":3.195,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirrors.nju.edu.cn/archlinuxcn/"}
-{"duration":null,"error":"URLError: <urlopen error [Errno 101] Network is unreachable>","last_sync":null,"ok":false,"t":1798545110.473,"url":"https://mirrors.sustech.edu.cn/archlinuxcn/"}
-{"duration":3.9978,"error":null,"last_sync":1798535596,"ok":true,"t":1798545110.473,"url":"https://mirrors.hust.edu.cn/archlinuxcn/"}
-{"duration":null,"error":"URLError: <urlopen error [Errno 101] Network is unreachable>","last_sync":null,"ok":false,"t":1798545110.473,"url":"https://mirrors.wsyu.edu.cn/archlinuxcn/"}
-{"duration":3.8262,"error":null,"last_sync":1798494056,"ok":true,"t":1798545110.473,"url":"https://mirror.lzu.edu.cn/archlinuxcn/"}
-{"duration":2.7633,"error":null,"last_sync":1798524047,"ok":true,"t":1798545110.473,"url":"https://mirrors.xjtu.edu.cn/archlinuxcn/"}
-{"duration":3.4758,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirror.nyist.edu.cn/archlinuxcn/"}
-{"duration":null,"error":"URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>","last_sync":null,"ok":false,"t":1798545110.473,"url":"https://mirrors.shanghaitech.edu.cn/archlinuxcn/"}
-{"duration":3.6412,"error":null,"last_sync":1798475720,"ok":true,"t":1798545110.473,"url":"https://mirror.iscas.ac.cn/archlinuxcn/"}
-{"duration":0.4186,"error":null,"last_sync":1798524047,"ok":true,"t":1798545110.473,"url":"https://mirrors.cicku.me/archlinuxcn/"}
-{"duration":2.5535,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://archlinux.ccns.ncku.edu.tw/archlinuxcn/"}
-{"duration":1.6808,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirror.twds.com.tw/archlinuxcn/"}
-{"duration":1.4659,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirrors.xtom.hk/archlinuxcn/"}
-{"duration":1.7467,"error":null,"last_sync":1798535596,"ok":true,"t":1798545110.473,"url":"https://mirrors.xtom.sg/archlinuxcn/"}
-{"duration":0.251,"error":null,"last_sync":1798535596,"ok":true,"t":1798545110.473,"url":"https://mirrors.xtom.us/archlinuxcn/"}
-{"duration":1.7017,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirrors.xtom.nl/archlinuxcn/"}
-{"duration":1.6921,"error":null,"last_sync":1798535596,"ok":true,"t":1798545110.473,"url":"https://mirrors.xtom.de/archlinuxcn/"}
-{"duration":2.2467,"error":null,"last_sync":1798535596,"ok":true,"t":1798545110.473,"url":"https://mirrors.xtom.ee/archlinuxcn/"}
-{"duration":1.5156,"error":null,"last_sync":1798535596,"ok":true,"t":1798545110.473,"url":"https://mirrors.xtom.jp/archlinuxcn/"}
-{"duration":1.7752,"error":null,"last_sync":1798541211,"ok":true,"t":1798545110.473,"url":"https://mirrors.xtom.au/archlinuxcn/"}
-{"duration":0.4928,"error":null,"last_sync":1798524047,"ok":true,"t":1798545110.473,"url":"https://mirrors.ocf.berkeley.edu/archlinuxcn/"}
 {"duration":1.315,"error":null,"last_sync":1798556539,"ok":true,"t":1798572307.882,"url":"https://repo.archlinuxcn.org/"}
 {"duration":null,"error":"URLError: <urlopen error [Errno 101] Network is unreachable>","last_sync":null,"ok":false,"t":1798572307.882,"url":"https://mirrors.cernet.edu.cn/archlinuxcn/"}
 {"duration":3.3835,"error":null,"last_sync":1798555217,"ok":true,"t":1798572307.882,"url":"https://mirrors.bfsu.edu.cn/archlinuxcn/"}
@@ -286,3 +250,39 @@
 {"duration":1.9473,"error":null,"last_sync":1798695909,"ok":true,"t":1798710021.108,"url":"https://mirrors.xtom.jp/archlinuxcn/"}
 {"duration":2.0475,"error":null,"last_sync":1798700895,"ok":true,"t":1798710021.108,"url":"https://mirrors.xtom.au/archlinuxcn/"}
 {"duration":1.2685,"error":null,"last_sync":1798700895,"ok":true,"t":1798710021.108,"url":"https://mirrors.ocf.berkeley.edu/archlinuxcn/"}
+{"duration":1.4203,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://repo.archlinuxcn.org/"}
+{"duration":null,"error":"URLError: <urlopen error [Errno 101] Network is unreachable>","last_sync":null,"ok":false,"t":1798738662.442,"url":"https://mirrors.cernet.edu.cn/archlinuxcn/"}
+{"duration":3.1746,"error":null,"last_sync":1798725949,"ok":true,"t":1798738662.442,"url":"https://mirrors.bfsu.edu.cn/archlinuxcn/"}
+{"duration":5.9124,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.pku.edu.cn/archlinuxcn/"}
+{"duration":3.2416,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.cloud.tencent.com/archlinuxcn/"}
+{"duration":1.1927,"error":"HTTP 403 Forbidden","last_sync":null,"ok":false,"t":1798738662.442,"url":"https://mirrors.163.com/archlinux-cn/"}
+{"duration":1.1375,"error":null,"last_sync":1798695909,"ok":true,"t":1798738662.442,"url":"https://mirrors.aliyun.com/archlinuxcn/"}
+{"duration":8.7258,"error":null,"last_sync":1798667128,"ok":true,"t":1798738662.442,"url":"https://repo.huaweicloud.com/archlinuxcn/"}
+{"duration":2.5992,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.tuna.tsinghua.edu.cn/archlinuxcn/"}
+{"duration":4.5483,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.ustc.edu.cn/archlinuxcn/"}
+{"duration":2.9637,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.qlu.edu.cn/archlinuxcn/"}
+{"duration":5.9243,"error":null,"last_sync":1798725297,"ok":true,"t":1798738662.442,"url":"https://mirrors.hit.edu.cn/archlinuxcn/"}
+{"duration":2.3695,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.jlu.edu.cn/archlinuxcn/"}
+{"duration":86.8194,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.zju.edu.cn/archlinuxcn/"}
+{"duration":3.8763,"error":null,"last_sync":1798727840,"ok":true,"t":1798738662.442,"url":"https://mirror.sjtu.edu.cn/archlinux-cn/"}
+{"duration":2.8018,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.nju.edu.cn/archlinuxcn/"}
+{"duration":2.6153,"error":null,"last_sync":1798727840,"ok":true,"t":1798738662.442,"url":"https://mirrors.sustech.edu.cn/archlinuxcn/"}
+{"duration":3.4643,"error":null,"last_sync":1798674216,"ok":true,"t":1798738662.442,"url":"https://mirrors.hust.edu.cn/archlinuxcn/"}
+{"duration":null,"error":"URLError: <urlopen error [Errno 101] Network is unreachable>","last_sync":null,"ok":false,"t":1798738662.442,"url":"https://mirrors.wsyu.edu.cn/archlinuxcn/"}
+{"duration":3.9087,"error":null,"last_sync":1798674216,"ok":true,"t":1798738662.442,"url":"https://mirror.lzu.edu.cn/archlinuxcn/"}
+{"duration":3.8905,"error":null,"last_sync":1798727840,"ok":true,"t":1798738662.442,"url":"https://mirrors.xjtu.edu.cn/archlinuxcn/"}
+{"duration":3.4782,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirror.nyist.edu.cn/archlinuxcn/"}
+{"duration":null,"error":"URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>","last_sync":null,"ok":false,"t":1798738662.442,"url":"https://mirrors.shanghaitech.edu.cn/archlinuxcn/"}
+{"duration":3.7136,"error":null,"last_sync":1798667128,"ok":true,"t":1798738662.442,"url":"https://mirror.iscas.ac.cn/archlinuxcn/"}
+{"duration":0.3049,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.cicku.me/archlinuxcn/"}
+{"duration":2.5846,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://archlinux.ccns.ncku.edu.tw/archlinuxcn/"}
+{"duration":1.4638,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirror.twds.com.tw/archlinuxcn/"}
+{"duration":1.9226,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.xtom.hk/archlinuxcn/"}
+{"duration":2.1053,"error":null,"last_sync":1798725949,"ok":true,"t":1798738662.442,"url":"https://mirrors.xtom.sg/archlinuxcn/"}
+{"duration":0.4241,"error":null,"last_sync":1798725949,"ok":true,"t":1798738662.442,"url":"https://mirrors.xtom.us/archlinuxcn/"}
+{"duration":1.5869,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.xtom.nl/archlinuxcn/"}
+{"duration":2.3674,"error":null,"last_sync":1798725949,"ok":true,"t":1798738662.442,"url":"https://mirrors.xtom.de/archlinuxcn/"}
+{"duration":1.7886,"error":null,"last_sync":1798725949,"ok":true,"t":1798738662.442,"url":"https://mirrors.xtom.ee/archlinuxcn/"}
+{"duration":1.3176,"error":null,"last_sync":1798725949,"ok":true,"t":1798738662.442,"url":"https://mirrors.xtom.jp/archlinuxcn/"}
+{"duration":1.6159,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.xtom.au/archlinuxcn/"}
+{"duration":0.3664,"error":null,"last_sync":1798730861,"ok":true,"t":1798738662.442,"url":"https://mirrors.ocf.berkeley.edu/archlinuxcn/"}
